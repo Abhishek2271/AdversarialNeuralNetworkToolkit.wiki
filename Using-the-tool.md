@@ -16,7 +16,7 @@ Then in the "training-options" section:
 4. Specify the quantization bitwidth in the "precision" field.
 5. To initate the training run "run_exp.py" file.
 
-#### b. You can also use the [initiate_task.py](https://gitlab.fokus.fraunhofer.de/sab/ANNT/-/blob/main/initiate_task.py) class which exposes training.
+#### b. You can also use the [initiate_task.py](https://github.com/Abhishek2271/AdversarialNeuralNetworkToolkit/blob/master/ANNT/initiate_task.py) class which exposes training.
 ````
 from ANNT import initiate_task
 
