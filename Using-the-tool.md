@@ -7,7 +7,8 @@ The API has three main modules:
 
 These three modules can be used to train, attack, and perform inferences. A use case is already developed and well commented, and thus can be used as a reference.
 
-The steps below are for performing single inference/ attack transfer using the _config.yml_ file and the corresponding _run_exp.py_ parser; _config_transfer_attack_multi_runs.yaml_ and the respective parser _run_transfer_attacks_multi_runs.py_ can be used to perform transfers on multiple target models at once.
+The steps below are for performing single inference/ attack transfer using the [_config.yml_](https://github.com/Abhishek2271/AdversarialNeuralNetworkToolkit/blob/master/ANNT/config.yaml) file and the corresponding [_run_exp.py_](https://github.com/Abhishek2271/AdversarialNeuralNetworkToolkit/blob/master/ANNT/run_exp.py) parser;   _config_transfer_attack_multi_runs.yaml_ and the respective parser _run_transfer_attacks_multi_runs.py_ can be used to perform transfers on multiple target models at once.  
+Please also refer to the [_config.yml_](https://github.com/Abhishek2271/AdversarialNeuralNetworkToolkit/blob/master/ANNT/config.yaml), the comments show what parameters are required to start a task
 
 ## For training:
 #### a. By using the config.yml file:
